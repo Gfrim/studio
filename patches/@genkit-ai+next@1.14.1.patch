@@ -1,0 +1,25 @@
+diff --git a/node_modules/@genkit-ai/next/package.json b/node_modules/@genkit-ai/next/package.json
+index 58a32a6..1a21d1b 100644
+--- a/node_modules/@genkit-ai/next/package.json
++++ b/node_modules/@genkit-ai/next/package.json
+@@ -23,7 +23,7 @@
+     "genkit": "workspace:^"
+   },
+   "peerDependencies": {
+-    "next": "^15.0.0",
++    "next": "^14.0.0",
+     "react": "^18.2.0"
+   },
+   "peerDependenciesMeta": {
+diff --git a/node_modules/@genkit-ai/next/README.md b/node_modules/@genkit-ai/next/README.md
+index a15a519..0988e0b 100644
+--- a/node_modules/@genkit-ai/next/README.md
++++ b/node_modules/@genkit-ai/next/README.md
+@@ -1,6 +1,6 @@
+ # @genkit-ai/next
+ 
+-This library provides Genkit integrations for Next.js 15.
++This library provides Genkit integrations for Next.js 14.
+ 
+ ## Installation
+ 
